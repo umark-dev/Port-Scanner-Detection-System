@@ -1,0 +1,2 @@
+[ALERT] Port scanning detected from 192.168.1.10 on ports ['443', '21', '25', '22', '80']
+[ALERT] Port scanning detected from 172.16.0.2 on ports ['443', '53', '25', '22', '110', '23']
